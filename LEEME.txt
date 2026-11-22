@@ -1,0 +1,6 @@
+RACHA QUEST — carpeta para GitHub (todo suelto, sin subcarpetas)
+
+1. Edita config.js y pega tu URL y anon key de Supabase (opcional: sin ellas corre en modo demo).
+2. Sube TODOS estos archivos a la raíz del repo en GitHub (Add file > Upload files).
+3. En Vercel conecta el repo. No necesita build ni variables de entorno.
+4. En Supabase corre las 3 migraciones (están en el proyecto: supabase/migrations).
